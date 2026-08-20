@@ -1,0 +1,13 @@
+# --- keep private working files out of the public website repo ---
+# WhatsApp chat export & attachments
+_chat.txt
+*.webp
+*-PHOTO-*.jpg
+*-STICKER-*.webp
+
+# business documents
+*.pdf
+
+# OS noise
+.DS_Store
+Thumbs.db
